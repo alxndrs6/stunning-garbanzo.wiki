@@ -32,11 +32,17 @@ ssh -T github@github.com
 #sprawdzenie podpiętego url do lokalnego git
 git remote -v
 
-#podpięcie repo
+#klonowanie repo
+git clone git@github.com:[username]/[repo].git
+
+#zainicjowanie repo
+git init
+
+#podpięcie folderu do pustego repo
 git remote add origin git@github.com:[username]/[repo].git
 
 #zmiana podpiętego url do lokalnego git
-git remote set-url origin git@github.com:alxndrs6/[repo name].git
+git remote set-url origin git@github.com:[username]/[repo name].git
 ```
 ## Zarządzanie repo
 ```bash
